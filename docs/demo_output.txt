@@ -1,0 +1,282 @@
+Java 1.8.0_482, Mac OS X x86_64
+
+=== 1. Ключова пара та біткойн-адреса (ключ із методичних вказівок) ===
+k (приватний ключ)     = 1E99423A4ED27608A15A2616A2B0E9E52CED330AC530EDCC32C8FFC6A526AEDD
+K = k × G, x           = f028892bad7ed57d2fb57bf33081d5cfcf6f9ed3d3d7f159c2e2fff579dc341a
+           y           = 07cf33da18bd734c600b96a72bbc4749d5141c90ec8ac328ae52ddfe2e505bdb
+K (стислий, SEC)       = 03f028892bad7ed57d2fb57bf33081d5cfcf6f9ed3d3d7f159c2e2fff579dc341a
+SHA256(K)              = 448997ae8759eb23d6c6b67de6fc3419006cbf061617c3e07323aaf5bcd53476
+RIPEMD160(SHA256(K))   = bbc1e42a39d05a4cc61752d6963b7f69d09bb27b
+Адреса (Base58Check)   = 1J7mdg5rbQyUHENYdx39WVWK7fsLpEoXZy
+
+=== 2. Цифровий підпис ECDSA у форматі JSON ===
+{
+  "publicKey": "MFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAECHN+YveC6NpzMGZ/F/qUb1Jd3DZCI87zRBgmuYUhpJO9eMI6MrZqgyXzqUsy/ni8tABJZDdh+bYLdt42p1HgHQ==",
+  "message": "Hello",
+  "signature": "MEYCIQCKsNJkqms0S+snDagy9A4G9Mth7PfQ1OR31gpwygO7SwIhALg01I/Gd4Y39sonJ40V2Ao8cI1nIX0KHPy542FjC5GK",
+  "algorithm": "SHA256withECDSA"
+}
+Перевірка підпису:                    true
+Перевірка після зміни повідомлення:   false
+
+=== 3. Гаманці учасників ===
+Alice  1LyHA3ngbF2ZPv3dA6fRfdw5YoCng25QLU
+Bob    1HiGTxSt8j8PD8DZ3x8qmLd83FSz6YnNxF
+Carol  16mLw8oqfBLkp3kbUNM84erQxnVZGq9UN
+Miner  1GRNcVzG1MCaSHa42t2Zd2qQsNk8SLguCK
+
+=== 4. Створення блокчейну та майнінг блоків ===
+Складність: nBits = 0x1e0fffff, target = 00000fffff000000000000000000000000000000000000000000000000000000
+Блок #0 видобуто: nonce = 426 390, 1,13 с, геш 00000dbb3e785bce303993f0217e26a48df3c8fe2f3a196fa5f22b6a9feecbd8
+Блок #1 видобуто: nonce = 436 077, 1,00 с, геш 00000e2a66bfba43132b83d53759a2641b3016793663aef6541a1a2513619efd
+Блок #2 видобуто: nonce = 436 712, 0,87 с, геш 00000ca1d5865101d8dde8aa06e446d4f1f5f14b3d709d4d08de4e6231dace7c
+Блок #3 видобуто: nonce = 61 395, 0,14 с, геш 00000ee9b0ca788c76b8192a2e256ec0ddce776711d059b4948fef5a7a3eb909
+
+Blockchain{blocks=4, difficultyTarget=0x1e0fffff}
+  #0 00000dbb3e785bce303993f0217e26a48df3c8fe2f3a196fa5f22b6a9feecbd8 ← 000000000000… (tx: 1)
+  #1 00000e2a66bfba43132b83d53759a2641b3016793663aef6541a1a2513619efd ← 00000dbb3e78… (tx: 3)
+  #2 00000ca1d5865101d8dde8aa06e446d4f1f5f14b3d709d4d08de4e6231dace7c ← 00000e2a66bf… (tx: 4)
+  #3 00000ee9b0ca788c76b8192a2e256ec0ddce776711d059b4948fef5a7a3eb909 ← 00000ca1d586… (tx: 3)
+
+=== 5. Блоки ланцюга ===
+Block #0
+  hash:              00000dbb3e785bce303993f0217e26a48df3c8fe2f3a196fa5f22b6a9feecbd8
+  version:           0x20000000
+  prevHash:          0000000000000000000000000000000000000000000000000000000000000000
+  merkleRoot:        573f6c57f275e5e7db2827d1e4c6f6dbff691e1183fe1f9757ef7c52dca89fc9
+  timestamp:         1796864039
+  difficultyTarget:  0x1e0fffff (target = 00000fffff000000000000000000000000000000000000000000000000000000)
+  nonce:             426390
+  transactions:      1
+  signature:         MEQCICKRdpyTgWvPR7G89cYXdmGdsfV+…
+    Transaction 573f6c57f275e5e7db2827d1e4c6f6dbff691e1183fe1f9757ef7c52dca89fc9
+      input:     COINBASE
+      output #0: 1GRNcVzG1MCaSHa42t2Zd2qQsNk8SLguCK ← 50.00000000 BTC
+      amount:    50.00000000 BTC
+      fee:       0.00000000 BTC
+      timestamp: 1796864039623
+      memo:      height=0
+      signature: —
+
+Block #1
+  hash:              00000e2a66bfba43132b83d53759a2641b3016793663aef6541a1a2513619efd
+  version:           0x20000000
+  prevHash:          00000dbb3e785bce303993f0217e26a48df3c8fe2f3a196fa5f22b6a9feecbd8
+  merkleRoot:        2153afeb27d4d403e01add4f88b801324f5183a79855b857d7d1f50a23c3186b
+  timestamp:         1796864040
+  difficultyTarget:  0x1e0fffff (target = 00000fffff000000000000000000000000000000000000000000000000000000)
+  nonce:             436077
+  transactions:      3
+  signature:         MEQCIEV4MTUNxTNvFRCX4BbW2GTU2BRl…
+    Transaction 628c86df8d2e8c2d62b5d4136a428ab3d839e51fc9682bfd057d00196a781e8e
+      input:     COINBASE
+      output #0: 1GRNcVzG1MCaSHa42t2Zd2qQsNk8SLguCK ← 50.00030000 BTC
+      amount:    50.00030000 BTC
+      fee:       0.00000000 BTC
+      timestamp: 1796864040783
+      memo:      height=1
+      signature: —
+    Transaction bd3ce017d0428debf40860dc148b940621a61a234bd851f49aaaa347f6911576
+      input:     1GRNcVzG1MCaSHa42t2Zd2qQsNk8SLguCK
+      output #0: 1LyHA3ngbF2ZPv3dA6fRfdw5YoCng25QLU ← 20.00000000 BTC
+      output #1: 1HiGTxSt8j8PD8DZ3x8qmLd83FSz6YnNxF ← 10.00000000 BTC
+      amount:    30.00000000 BTC
+      fee:       0.00020000 BTC
+      timestamp: 1796864040767
+      signature: MEUCIFr3JzI75gjWrkslWc6vtK4Ma94m…
+    Transaction 7bc0255aa5c7acd29205c7017d5fff7f5b735629ee132999f3eff1259be0df99
+      input:     1GRNcVzG1MCaSHa42t2Zd2qQsNk8SLguCK
+      output #0: 16mLw8oqfBLkp3kbUNM84erQxnVZGq9UN ← 5.00000000 BTC
+      amount:    5.00000000 BTC
+      fee:       0.00010000 BTC
+      timestamp: 1796864040777
+      signature: MEUCIF6PK7G7oHR7782Y+exh+W6Et5EI…
+
+Block #2
+  hash:              00000ca1d5865101d8dde8aa06e446d4f1f5f14b3d709d4d08de4e6231dace7c
+  version:           0x20000000
+  prevHash:          00000e2a66bfba43132b83d53759a2641b3016793663aef6541a1a2513619efd
+  merkleRoot:        25a464bb0db009495aafc200a9888df33ded4a3f6388623d73c540f9b427f0c3
+  timestamp:         1796864041
+  difficultyTarget:  0x1e0fffff (target = 00000fffff000000000000000000000000000000000000000000000000000000)
+  nonce:             436712
+  transactions:      4
+  signature:         MEUCIFU6J1VXv6av6UFGMZf5POQFqIc7…
+    Transaction 2c06ba3f28bb140ad57f3d8597eea9134d497b9dffe0aac80355c2669bd9e583
+      input:     COINBASE
+      output #0: 1GRNcVzG1MCaSHa42t2Zd2qQsNk8SLguCK ← 50.00035000 BTC
+      amount:    50.00035000 BTC
+      fee:       0.00000000 BTC
+      timestamp: 1796864041791
+      memo:      height=2
+      signature: —
+    Transaction b9af674cc5e5bee192cbb1739fcc926bdea34a84666749bb41c34be07a945033
+      input:     1LyHA3ngbF2ZPv3dA6fRfdw5YoCng25QLU
+      output #0: 1HiGTxSt8j8PD8DZ3x8qmLd83FSz6YnNxF ← 4.50000000 BTC
+      amount:    4.50000000 BTC
+      fee:       0.00015000 BTC
+      timestamp: 1796864041786
+      signature: MEYCIQDbZ/HlqQ7r+XAhzXwgXfJBLXT4…
+    Transaction d96245039f7e9be52a9ac4f157a63c54457797dcd5536748d01be23eb49531e6
+      input:     1LyHA3ngbF2ZPv3dA6fRfdw5YoCng25QLU
+      output #0: 16mLw8oqfBLkp3kbUNM84erQxnVZGq9UN ← 2.00000000 BTC
+      amount:    2.00000000 BTC
+      fee:       0.00010000 BTC
+      timestamp: 1796864041789
+      signature: MEQCIC65kMgl3VS8Q1QCI9m8mbqjzUsi…
+    Transaction 8257de64ea6184bbb4833a312a64dcdf7cd66d13f884cf9b29bb06026e5ddf3d
+      input:     1HiGTxSt8j8PD8DZ3x8qmLd83FSz6YnNxF
+      output #0: 16mLw8oqfBLkp3kbUNM84erQxnVZGq9UN ← 1.50000000 BTC
+      amount:    1.50000000 BTC
+      fee:       0.00010000 BTC
+      timestamp: 1796864041790
+      signature: MEUCIE6y5VV5HiEv1XHJ8HiuXzMWAggj…
+
+Block #3
+  hash:              00000ee9b0ca788c76b8192a2e256ec0ddce776711d059b4948fef5a7a3eb909
+  version:           0x20000000
+  prevHash:          00000ca1d5865101d8dde8aa06e446d4f1f5f14b3d709d4d08de4e6231dace7c
+  merkleRoot:        34b0aa64871ffb3144ac70ba8689bd4cb7796980dbc4262f58bb11925a2b929a
+  timestamp:         1796864042
+  difficultyTarget:  0x1e0fffff (target = 00000fffff000000000000000000000000000000000000000000000000000000)
+  nonce:             61395
+  transactions:      3
+  signature:         MEUCIE5tB0w//Szr4Rfc+a2c26KOAbgm…
+    Transaction 3a56d2461f1765edea0c2d8443afc20ee7327c2628f2c7760758312703324bc4
+      input:     COINBASE
+      output #0: 1GRNcVzG1MCaSHa42t2Zd2qQsNk8SLguCK ← 50.00013000 BTC
+      amount:    50.00013000 BTC
+      fee:       0.00000000 BTC
+      timestamp: 1796864042665
+      memo:      height=3
+      signature: —
+    Transaction 11bd4c36cb502c32df1aeca91534923e13603a2574cf7e9607f33393061e65f7
+      input:     16mLw8oqfBLkp3kbUNM84erQxnVZGq9UN
+      output #0: 1LyHA3ngbF2ZPv3dA6fRfdw5YoCng25QLU ← 0.75000000 BTC
+      amount:    0.75000000 BTC
+      fee:       0.00005000 BTC
+      timestamp: 1796864042662
+      signature: MEQCIEdqFFXRVLCgz3Ka/okzyBqD6R3j…
+    Transaction 6ff54a0bf659c6a5f0c8939fea7043acbfd994b386a9bf846a1448ec3219a225
+      input:     1HiGTxSt8j8PD8DZ3x8qmLd83FSz6YnNxF
+      output #0: 1LyHA3ngbF2ZPv3dA6fRfdw5YoCng25QLU ← 1.00000000 BTC
+      output #1: 16mLw8oqfBLkp3kbUNM84erQxnVZGq9UN ← 1.00000000 BTC
+      amount:    2.00000000 BTC
+      fee:       0.00008000 BTC
+      timestamp: 1796864042663
+      signature: MEQCIE64gr/Nx3Bc5KcNixNZ7VJFgxyj…
+
+
+=== 6. Транзакція у форматі JSON ===
+{
+  "txHash": "b9af674cc5e5bee192cbb1739fcc926bdea34a84666749bb41c34be07a945033",
+  "input": "1LyHA3ngbF2ZPv3dA6fRfdw5YoCng25QLU",
+  "outputs": [
+    {
+      "address": "1HiGTxSt8j8PD8DZ3x8qmLd83FSz6YnNxF",
+      "amount": 450000000
+    }
+  ],
+  "amount": 450000000,
+  "fee": 15000,
+  "txTimestamp": 1796864041786,
+  "memo": "",
+  "senderPublicKey": "MFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAECHN+YveC6NpzMGZ/F/qUb1Jd3DZCI87zRBgmuYUhpJO9eMI6MrZqgyXzqUsy/ni8tABJZDdh+bYLdt42p1HgHQ==",
+  "signature": "MEYCIQDbZ/HlqQ7r+XAhzXwgXfJBLXT41n9jiRbH+YAESxYdtAIhANfuxZPrXF1LcSZ6Xqg3UAgl7nDwsd9JlUQkNwqDjnzh"
+}
+
+=== 7. Дерево Меркла блоку #2 ===
+MerkleTree{leaves=4, depth=2, root=25a464bb0db009495aafc200a9888df33ded4a3f6388623d73c540f9b427f0c3}
+  рівень 2: 25a464bb0db0… 
+  рівень 1: d0a94b06dc75… 89b100b8ab07… 
+  рівень 0: 2c06ba3f28bb… b9af674cc5e5… d96245039f7e… 8257de64ea61… 
+
+=== 8. Верифікація транзакцій і блоків ===
+Блок #0: геш ✓, PoW ✓, Merkle root ✓, підпис ✓ → ДІЙСНИЙ
+    tx 573f6c57f275e5e7…: геш ✓, підпис ✓
+Блок #1: геш ✓, PoW ✓, Merkle root ✓, підпис ✓ → ДІЙСНИЙ
+    tx 628c86df8d2e8c2d…: геш ✓, підпис ✓
+    tx bd3ce017d0428deb…: геш ✓, підпис ✓
+    tx 7bc0255aa5c7acd2…: геш ✓, підпис ✓
+Блок #2: геш ✓, PoW ✓, Merkle root ✓, підпис ✓ → ДІЙСНИЙ
+    tx 2c06ba3f28bb140a…: геш ✓, підпис ✓
+    tx b9af674cc5e5bee1…: геш ✓, підпис ✓
+    tx d96245039f7e9be5…: геш ✓, підпис ✓
+    tx 8257de64ea6184bb…: геш ✓, підпис ✓
+Блок #3: геш ✓, PoW ✓, Merkle root ✓, підпис ✓ → ДІЙСНИЙ
+    tx 3a56d2461f1765ed…: геш ✓, підпис ✓
+    tx 11bd4c36cb502c32…: геш ✓, підпис ✓
+    tx 6ff54a0bf659c6a5…: геш ✓, підпис ✓
+Ланцюг коректний: true
+
+=== 9. Баланси (похідна величина, обчислена з транзакцій ланцюга) ===
+Alice  15.24975000 BTC
+Bob    10.99982000 BTC
+Carol  8.74995000 BTC
+Miner  165.00048000 BTC
+
+=== 10. Спроби підробки ===
+а) Сума переказу Alice → Bob у блоці #2 змінена з 4.5 на 40 BTC:
+   ✗ tx b9af674cc5e5…: геш не відповідає даним транзакції
+   ✗ блок #2: недостатньо коштів на 1LyHA3ngbF2ZPv3dA6fRfdw5YoCng25QLU (баланс 20.00000000 BTC, потрібно 40.00015000 BTC)
+б) Додатково перераховано txHash зміненої транзакції:
+   ✗ блок #2: Merkle root не відповідає транзакціям
+   ✗ tx d42843bfdb34…: недійсний цифровий підпис
+   ✗ блок #2: недостатньо коштів на 1LyHA3ngbF2ZPv3dA6fRfdw5YoCng25QLU (баланс 20.00000000 BTC, потрібно 40.00015000 BTC)
+   Відновлено початкові дані → ланцюг коректний: true
+в) У блоці #1 підмінено транзакцію (отримувач Carol → Bob):
+   ✗ блок #1: Merkle root не відповідає транзакціям
+г) Для зміненого блоку #1 перебудовано Merkle root і заново виконано майнінг:
+   блок #1 сам по собі дійсний: true
+   ✗ блок #2: prevHash не збігається з гешем блоку #1
+   → щоб приховати зміну, довелося б перемайнити всі наступні блоки.
+   Відновлено оригінальний блок → ланцюг коректний: true
+д) Carol намагається переказати 100 BTC при балансі 8.74995000 BTC:
+   ✗ відхилено: Блок недійсний: [блок #4: недостатньо коштів на 16mLw8oqfBLkp3kbUNM84erQxnVZGq9UN (баланс 8.74995000 BTC, потрібно 100.00000000 BTC)]
+е) Повторне включення вже підтвердженої транзакції Alice → Bob:
+   ✗ відхилено: Блок недійсний: [блок #4: повторна транзакція b9af674cc5e5…]
+є) Bob намагається підписати переказ з адреси Alice:
+   ✗ відхилено: Гаманець Bob не є власником адреси 1LyHA3ngbF2ZPv3dA6fRfdw5YoCng25QLU
+Підсумок: блоків у ланцюгу 4, ланцюг коректний: true
+
+=== 11. Перевірка на реальних заголовках Bitcoin ===
+Генезис-блок Bitcoin (03.01.2009):
+  обчислений геш: 000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f
+  PoW: ✓
+Блок Bitcoin №900 000 (06.06.2025):
+  заголовок:      00a0ab20247d4d9f582f9750344cdf62c46d81d046be960340960100000000000000000070f96945530651135839d8adc3f40e595118ec74c7ad81a3d17bb022e554fb0c937f4268743702177ad05f92
+  обчислений геш: 000000000000000000010538edbfd2d5b809a33dd83f284aeea41c6d0d96968a
+  PoW: ✓, difficulty = 126 982 285 146 989,3
+
+=== 12. Аналіз структури реальної транзакції Bitcoin (блок №900 000) ===
+txid:       c5908e04daea83ec38101692a0663130bcafa7d0ddaef1fd8821d179d1db1c8c
+version:    2
+segwit:     false
+size:       417 байт, weight: 1668 WU
+inputs:     1
+  #0 outpoint 0b027a1d8e16f279eb2bce977536db83e5e0570145921262ad7c21f5524eaad6:5
+     scriptSig (106 байт): PUSH(71)<3044022059b7…9c776501> PUSH(33)<0273db3de94d…03baec72>
+     sequence 0xffffffff
+outputs:    8
+  #0 0.00010000 BTC  P2WPKH   OP_0 PUSH(20)<9ae6d40126ae…b51cc0fa>
+  #1 0.00082971 BTC  P2PKH    1Ep9h83bhzyjoRiCkG7e45bHRD3ApZh4QS
+  #2 0.00121730 BTC  P2PKH    13qpzTcRsRnaG4e4fZgwr2Y3qf8fZktKUX
+  #3 0.00125501 BTC  P2PKH    1J5VmAoXLfwsT4h18hJTLtFejsVV7gTSAK
+  #4 0.00381470 BTC  P2WPKH   OP_0 PUSH(20)<9b2b03bdaee3…e9616e63>
+  #5 0.00532000 BTC  P2WPKH   OP_0 PUSH(20)<d8bf5f3b564d…3c663aed>
+  #6 0.00700000 BTC  P2WPKH   OP_0 PUSH(20)<b5904e0fb7a5…294ddb2b>
+  #7 0.42898402 BTC  P2PKH    18deZKbCxS6kFeuqdVHdgspFuCawUoE8V7
+total out:  0.44852074 BTC
+locktime:   0
+
+SHA256d(серіалізація) = txid з експлорера: true
+scriptSig входу #0 = <підпис DER + SIGHASH> <відкритий ключ>:
+  підпис (71 байт), тип SIGHASH = 0x01 (SIGHASH_ALL)
+  відкритий ключ K = 0273db3de94dfb55d038e5efa046546d7601b324a720bc04147c2d66ee03baec72
+  HASH160(K) = 6884b63e3e487606b9800b26f0d3bc2548cf24d1 → адреса 1AXeFwAnsd1BkvBwPumsNnjzp4sAEUwyMX
+  адреса збігається з адресою витрачуваного виходу (P2PKH): true
+Комісія = вхід − виходи = 0.44855514 BTC − 0.44852074 BTC = 0.00003440 BTC
+Ставка комісії: 8,25 сат/vB
+Типи виходів: {P2WPKH=4, P2PKH=4}
+
+Ланцюг експортовано у data/chain.json

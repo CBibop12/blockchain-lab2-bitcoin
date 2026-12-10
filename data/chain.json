@@ -1,0 +1,291 @@
+{
+  "difficultyTarget": "0x1e0fffff",
+  "blocks": [
+    {
+      "height": 0,
+      "hash": "00000dbb3e785bce303993f0217e26a48df3c8fe2f3a196fa5f22b6a9feecbd8",
+      "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "merkleRoot": "573f6c57f275e5e7db2827d1e4c6f6dbff691e1183fe1f9757ef7c52dca89fc9",
+      "timestamp": 1796864039,
+      "bits": "0x1e0fffff",
+      "nonce": 426390,
+      "signature": "MEQCICKRdpyTgWvPR7G89cYXdmGdsfV+b3jFyG/BFq/1dO5RAiBpkfmz5z7Dz+TQhaTrFZ3IeIk6+z63wxZKz/diX1Nh4A==",
+      "transactions": [
+        {
+          "txHash": "573f6c57f275e5e7db2827d1e4c6f6dbff691e1183fe1f9757ef7c52dca89fc9",
+          "input": "COINBASE",
+          "outputs": [
+            {
+              "address": "1GRNcVzG1MCaSHa42t2Zd2qQsNk8SLguCK",
+              "amount": 5000000000
+            }
+          ],
+          "amount": 5000000000,
+          "fee": 0,
+          "txTimestamp": 1796864039623,
+          "memo": "height=0",
+          "senderPublicKey": null,
+          "signature": null
+        }
+      ],
+      "merkleLevels": [
+        [
+          "573f6c57f275e5e7db2827d1e4c6f6dbff691e1183fe1f9757ef7c52dca89fc9"
+        ]
+      ]
+    },
+    {
+      "height": 1,
+      "hash": "00000e2a66bfba43132b83d53759a2641b3016793663aef6541a1a2513619efd",
+      "prevHash": "00000dbb3e785bce303993f0217e26a48df3c8fe2f3a196fa5f22b6a9feecbd8",
+      "merkleRoot": "2153afeb27d4d403e01add4f88b801324f5183a79855b857d7d1f50a23c3186b",
+      "timestamp": 1796864040,
+      "bits": "0x1e0fffff",
+      "nonce": 436077,
+      "signature": "MEQCIEV4MTUNxTNvFRCX4BbW2GTU2BRlWV5mok1C/KnrAuauAiBYbSo47GBb24EA3CMoDK88izEnbqa7MKH7l7jpux+Rqg==",
+      "transactions": [
+        {
+          "txHash": "628c86df8d2e8c2d62b5d4136a428ab3d839e51fc9682bfd057d00196a781e8e",
+          "input": "COINBASE",
+          "outputs": [
+            {
+              "address": "1GRNcVzG1MCaSHa42t2Zd2qQsNk8SLguCK",
+              "amount": 5000030000
+            }
+          ],
+          "amount": 5000030000,
+          "fee": 0,
+          "txTimestamp": 1796864040783,
+          "memo": "height=1",
+          "senderPublicKey": null,
+          "signature": null
+        },
+        {
+          "txHash": "bd3ce017d0428debf40860dc148b940621a61a234bd851f49aaaa347f6911576",
+          "input": "1GRNcVzG1MCaSHa42t2Zd2qQsNk8SLguCK",
+          "outputs": [
+            {
+              "address": "1LyHA3ngbF2ZPv3dA6fRfdw5YoCng25QLU",
+              "amount": 2000000000
+            },
+            {
+              "address": "1HiGTxSt8j8PD8DZ3x8qmLd83FSz6YnNxF",
+              "amount": 1000000000
+            }
+          ],
+          "amount": 3000000000,
+          "fee": 20000,
+          "txTimestamp": 1796864040767,
+          "memo": "",
+          "senderPublicKey": "MFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEZ5npTSQ/YsKt+PYZrUvxQ8bhDAzZ7KMGH21U05qkOedFraj5aLP9hd0jAm7HEN47kVp/rV/nFfG/5qI7oozQDg==",
+          "signature": "MEUCIFr3JzI75gjWrkslWc6vtK4Ma94mGCCgrg0KGkeK+A2yAiEAgjBKqmW6QLmCIGsF/S3LIWGvr6jbcSiRq5lntA+U17I="
+        },
+        {
+          "txHash": "7bc0255aa5c7acd29205c7017d5fff7f5b735629ee132999f3eff1259be0df99",
+          "input": "1GRNcVzG1MCaSHa42t2Zd2qQsNk8SLguCK",
+          "outputs": [
+            {
+              "address": "16mLw8oqfBLkp3kbUNM84erQxnVZGq9UN",
+              "amount": 500000000
+            }
+          ],
+          "amount": 500000000,
+          "fee": 10000,
+          "txTimestamp": 1796864040777,
+          "memo": "",
+          "senderPublicKey": "MFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEZ5npTSQ/YsKt+PYZrUvxQ8bhDAzZ7KMGH21U05qkOedFraj5aLP9hd0jAm7HEN47kVp/rV/nFfG/5qI7oozQDg==",
+          "signature": "MEUCIF6PK7G7oHR7782Y+exh+W6Et5EIuV4/F4XpSF60yrRuAiEA4DLKOpaA9gvk/GFt8Yef7fn7Dz4uCZi1BRVT/GhgvI0="
+        }
+      ],
+      "merkleLevels": [
+        [
+          "628c86df8d2e8c2d62b5d4136a428ab3d839e51fc9682bfd057d00196a781e8e",
+          "bd3ce017d0428debf40860dc148b940621a61a234bd851f49aaaa347f6911576",
+          "7bc0255aa5c7acd29205c7017d5fff7f5b735629ee132999f3eff1259be0df99"
+        ],
+        [
+          "77e028b6815f44c44c836c54824e8a793d5b202cd3b45610c87b3d330a5c1c72",
+          "0fdee8b268e50a262d5521873a45792ee49996729a46437eb9c9bad409d99ef1"
+        ],
+        [
+          "2153afeb27d4d403e01add4f88b801324f5183a79855b857d7d1f50a23c3186b"
+        ]
+      ]
+    },
+    {
+      "height": 2,
+      "hash": "00000ca1d5865101d8dde8aa06e446d4f1f5f14b3d709d4d08de4e6231dace7c",
+      "prevHash": "00000e2a66bfba43132b83d53759a2641b3016793663aef6541a1a2513619efd",
+      "merkleRoot": "25a464bb0db009495aafc200a9888df33ded4a3f6388623d73c540f9b427f0c3",
+      "timestamp": 1796864041,
+      "bits": "0x1e0fffff",
+      "nonce": 436712,
+      "signature": "MEUCIFU6J1VXv6av6UFGMZf5POQFqIc7s6tGKDRMlIcPMkNHAiEAya/dvnrcslXjWfVBeZYa+qAZlNQCNWb5b+wfjSk0Oi0=",
+      "transactions": [
+        {
+          "txHash": "2c06ba3f28bb140ad57f3d8597eea9134d497b9dffe0aac80355c2669bd9e583",
+          "input": "COINBASE",
+          "outputs": [
+            {
+              "address": "1GRNcVzG1MCaSHa42t2Zd2qQsNk8SLguCK",
+              "amount": 5000035000
+            }
+          ],
+          "amount": 5000035000,
+          "fee": 0,
+          "txTimestamp": 1796864041791,
+          "memo": "height=2",
+          "senderPublicKey": null,
+          "signature": null
+        },
+        {
+          "txHash": "b9af674cc5e5bee192cbb1739fcc926bdea34a84666749bb41c34be07a945033",
+          "input": "1LyHA3ngbF2ZPv3dA6fRfdw5YoCng25QLU",
+          "outputs": [
+            {
+              "address": "1HiGTxSt8j8PD8DZ3x8qmLd83FSz6YnNxF",
+              "amount": 450000000
+            }
+          ],
+          "amount": 450000000,
+          "fee": 15000,
+          "txTimestamp": 1796864041786,
+          "memo": "",
+          "senderPublicKey": "MFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAECHN+YveC6NpzMGZ/F/qUb1Jd3DZCI87zRBgmuYUhpJO9eMI6MrZqgyXzqUsy/ni8tABJZDdh+bYLdt42p1HgHQ==",
+          "signature": "MEYCIQDbZ/HlqQ7r+XAhzXwgXfJBLXT41n9jiRbH+YAESxYdtAIhANfuxZPrXF1LcSZ6Xqg3UAgl7nDwsd9JlUQkNwqDjnzh"
+        },
+        {
+          "txHash": "d96245039f7e9be52a9ac4f157a63c54457797dcd5536748d01be23eb49531e6",
+          "input": "1LyHA3ngbF2ZPv3dA6fRfdw5YoCng25QLU",
+          "outputs": [
+            {
+              "address": "16mLw8oqfBLkp3kbUNM84erQxnVZGq9UN",
+              "amount": 200000000
+            }
+          ],
+          "amount": 200000000,
+          "fee": 10000,
+          "txTimestamp": 1796864041789,
+          "memo": "",
+          "senderPublicKey": "MFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAECHN+YveC6NpzMGZ/F/qUb1Jd3DZCI87zRBgmuYUhpJO9eMI6MrZqgyXzqUsy/ni8tABJZDdh+bYLdt42p1HgHQ==",
+          "signature": "MEQCIC65kMgl3VS8Q1QCI9m8mbqjzUsiTSe4hy/ABwL7jOOqAiAf2LSb49begiYNUf5I8DQM2VSblSPv0VP5DmgV0ZseSA=="
+        },
+        {
+          "txHash": "8257de64ea6184bbb4833a312a64dcdf7cd66d13f884cf9b29bb06026e5ddf3d",
+          "input": "1HiGTxSt8j8PD8DZ3x8qmLd83FSz6YnNxF",
+          "outputs": [
+            {
+              "address": "16mLw8oqfBLkp3kbUNM84erQxnVZGq9UN",
+              "amount": 150000000
+            }
+          ],
+          "amount": 150000000,
+          "fee": 10000,
+          "txTimestamp": 1796864041790,
+          "memo": "",
+          "senderPublicKey": "MFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEWrJQuVPac2/By0Pwb2jvgHtCtPHK3KBVx3FIwG1iS3sXCTId9zFYiqxOt/ZYN4OZrCqjfnnS4QKivyM3muvFLA==",
+          "signature": "MEUCIE6y5VV5HiEv1XHJ8HiuXzMWAggjkwrOsFXozMYD1jU4AiEAjC+pKRSzTR1lpgyv3s5rBe7c6cZPPn1TXfpaP73smfY="
+        }
+      ],
+      "merkleLevels": [
+        [
+          "2c06ba3f28bb140ad57f3d8597eea9134d497b9dffe0aac80355c2669bd9e583",
+          "b9af674cc5e5bee192cbb1739fcc926bdea34a84666749bb41c34be07a945033",
+          "d96245039f7e9be52a9ac4f157a63c54457797dcd5536748d01be23eb49531e6",
+          "8257de64ea6184bbb4833a312a64dcdf7cd66d13f884cf9b29bb06026e5ddf3d"
+        ],
+        [
+          "d0a94b06dc753f6cf66b802f488efa4d3b215e80009fddf0ff37510828857ea0",
+          "89b100b8ab07b569d1c576b0550e7084d76d2310119f7cee20413fa2e2f6069c"
+        ],
+        [
+          "25a464bb0db009495aafc200a9888df33ded4a3f6388623d73c540f9b427f0c3"
+        ]
+      ]
+    },
+    {
+      "height": 3,
+      "hash": "00000ee9b0ca788c76b8192a2e256ec0ddce776711d059b4948fef5a7a3eb909",
+      "prevHash": "00000ca1d5865101d8dde8aa06e446d4f1f5f14b3d709d4d08de4e6231dace7c",
+      "merkleRoot": "34b0aa64871ffb3144ac70ba8689bd4cb7796980dbc4262f58bb11925a2b929a",
+      "timestamp": 1796864042,
+      "bits": "0x1e0fffff",
+      "nonce": 61395,
+      "signature": "MEUCIE5tB0w//Szr4Rfc+a2c26KOAbgmU6FQpXyHGbPVyt6VAiEA7IDI5gPmBmDCA9SpuSx7elvf0hh4dKOfN3l4hS+1Ia4=",
+      "transactions": [
+        {
+          "txHash": "3a56d2461f1765edea0c2d8443afc20ee7327c2628f2c7760758312703324bc4",
+          "input": "COINBASE",
+          "outputs": [
+            {
+              "address": "1GRNcVzG1MCaSHa42t2Zd2qQsNk8SLguCK",
+              "amount": 5000013000
+            }
+          ],
+          "amount": 5000013000,
+          "fee": 0,
+          "txTimestamp": 1796864042665,
+          "memo": "height=3",
+          "senderPublicKey": null,
+          "signature": null
+        },
+        {
+          "txHash": "11bd4c36cb502c32df1aeca91534923e13603a2574cf7e9607f33393061e65f7",
+          "input": "16mLw8oqfBLkp3kbUNM84erQxnVZGq9UN",
+          "outputs": [
+            {
+              "address": "1LyHA3ngbF2ZPv3dA6fRfdw5YoCng25QLU",
+              "amount": 75000000
+            }
+          ],
+          "amount": 75000000,
+          "fee": 5000,
+          "txTimestamp": 1796864042662,
+          "memo": "",
+          "senderPublicKey": "MFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAElhwL04++NeKRQKQzZKyfqj+oAy8OIxDknP0L6kzqjnC1aU99SD2sSix+iXK5Arji1JGvvJGhHF78wNIdMw24Ng==",
+          "signature": "MEQCIEdqFFXRVLCgz3Ka/okzyBqD6R3jpLwzR1Hmu7JLI0XZAiAV9+omqjjJU/Xny9zzf8e5mN43gJUBhjDLNYUac1YKGA=="
+        },
+        {
+          "txHash": "6ff54a0bf659c6a5f0c8939fea7043acbfd994b386a9bf846a1448ec3219a225",
+          "input": "1HiGTxSt8j8PD8DZ3x8qmLd83FSz6YnNxF",
+          "outputs": [
+            {
+              "address": "1LyHA3ngbF2ZPv3dA6fRfdw5YoCng25QLU",
+              "amount": 100000000
+            },
+            {
+              "address": "16mLw8oqfBLkp3kbUNM84erQxnVZGq9UN",
+              "amount": 100000000
+            }
+          ],
+          "amount": 200000000,
+          "fee": 8000,
+          "txTimestamp": 1796864042663,
+          "memo": "",
+          "senderPublicKey": "MFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEWrJQuVPac2/By0Pwb2jvgHtCtPHK3KBVx3FIwG1iS3sXCTId9zFYiqxOt/ZYN4OZrCqjfnnS4QKivyM3muvFLA==",
+          "signature": "MEQCIE64gr/Nx3Bc5KcNixNZ7VJFgxyjPB8Wkzp8u+xcSo6oAiAAqCf8pz73W3FP2XLzNaWGUM4jPXEQCYDcoyYGqKVQyA=="
+        }
+      ],
+      "merkleLevels": [
+        [
+          "3a56d2461f1765edea0c2d8443afc20ee7327c2628f2c7760758312703324bc4",
+          "11bd4c36cb502c32df1aeca91534923e13603a2574cf7e9607f33393061e65f7",
+          "6ff54a0bf659c6a5f0c8939fea7043acbfd994b386a9bf846a1448ec3219a225"
+        ],
+        [
+          "27687bf481f3eea0d8248650ad66446fc77053c2be098e192f4ca7280b9fd7fb",
+          "943cf3126470faadadbe744303fff46ffd9e2b8424ad392a731a592b0de6761c"
+        ],
+        [
+          "34b0aa64871ffb3144ac70ba8689bd4cb7796980dbc4262f58bb11925a2b929a"
+        ]
+      ]
+    }
+  ],
+  "balances": {
+    "1HiGTxSt8j8PD8DZ3x8qmLd83FSz6YnNxF": 1099982000,
+    "1LyHA3ngbF2ZPv3dA6fRfdw5YoCng25QLU": 1524975000,
+    "16mLw8oqfBLkp3kbUNM84erQxnVZGq9UN": 874995000,
+    "1GRNcVzG1MCaSHa42t2Zd2qQsNk8SLguCK": 16500048000
+  }
+}
